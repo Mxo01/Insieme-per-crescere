@@ -1,0 +1,9 @@
+All rights reserved.
+
+Copyright (c) 2026 Mario Di Modica
+
+This repository is published so it can be read. It is not open source and no licence is granted: no part of it — source code, documentation, design or other content — may be copied, modified, merged, published, distributed, sublicensed, sold or otherwise used without the copyright holder's prior written permission.
+
+Third-party assets keep their own licences. The images under `portfolio/public/images` and `dashboard/public/images` are not covered by this notice. `portfolio/public/images/profile-pic.jpg` shows a person: this notice cannot and does not grant any right over that likeness, and the repository records no provenance or consent for the photograph. The Firebase runtime, the Firebase configuration and every dependency keep the terms they ship with.
+
+The software is provided "as is", without warranty of any kind, express or implied.
